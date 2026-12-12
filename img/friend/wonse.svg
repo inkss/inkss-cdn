@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WX 友情链接图标（线框）">
+  <title>WX 友情链接 · 线框</title>
+  <circle cx="32" cy="32" r="31" fill="#4EA8FF"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 20 L23.5 45 L39 20 M25 20 L40.5 45 L50 20"
+          stroke="#FFFFFF" stroke-width="6.5"/>
+    <path d="M17 23 L24 40 L36.5 23 M28 23 L40 40 L47 23"
+          stroke="#4EA8FF" stroke-width="3.5"/>
+  </g>
+</svg>
